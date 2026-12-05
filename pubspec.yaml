@@ -1,0 +1,49 @@
+name: contextos
+description: ContextOS – Context Adaptive Mobile Computing Android application built with Flutter, Clean Architecture, MVVM, Riverpod, SQLite, and Firebase.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management (Riverpod)
+  flutter_riverpod: ^2.5.1
+
+  # Local Persistence (SQLite)
+  sqflite: ^2.3.3+1
+  path: ^1.9.0
+  shared_preferences: ^2.2.3
+
+  # Sensors & Device Telemetry
+  battery_plus: ^6.0.1
+  sensors_plus: ^5.0.1
+  connectivity_plus: ^6.0.3
+  geolocator: ^12.0.0
+  noise_meter: ^5.0.2
+  screen_brightness: ^1.0.1
+  permission_handler: ^11.3.1
+
+  # Firebase Integration
+  firebase_core: ^3.1.0
+  cloud_firestore: ^5.0.1
+  firebase_auth: ^5.1.0
+  firebase_analytics: ^11.0.1
+
+  # UI & Real-Time Charts
+  fl_chart: ^0.68.0
+  intl: ^0.19.0
+  uuid: ^4.4.0
+  speech_to_text: ^7.5.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  sqflite_common_ffi: ^2.3.3
+
+flutter:
+  uses-material-design: true
